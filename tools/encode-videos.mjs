@@ -63,6 +63,13 @@ const clips = [
     src: 'Hard_Surface_Modeling_VFB_Stuttgart_Champions_League_Roblox_UGC_Clothing_2024.mp4', slug: 'vfb-stuttgart-roblox-ugc', size: 1080, fps: 30, crf: 23,
     preview: { start: 0, duration: 3.3 }, poster: 0.3,
   },
+  // 16:9 and 22s long, unlike the square turntables: the card loop takes an
+  // excerpt from the middle, where the antibodies meet the spike proteins, and
+  // crossfades so a cut out of a continuous shot still loops cleanly.
+  {
+    src: 'Visualisation_Antibody_Animation_1280x720.mp4', slug: 'antibody', width: 1280, fps: 25, crf: 23,
+    preview: { start: 8.5, duration: 3.3, crossfade: 0.4 }, poster: 12,
+  },
 ];
 
 const H264 = ['-c:v', 'libx264', '-preset', 'slow', '-profile:v', 'high', '-pix_fmt', 'yuv420p', '-movflags', '+faststart'];
