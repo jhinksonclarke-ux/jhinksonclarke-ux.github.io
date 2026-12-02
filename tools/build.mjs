@@ -393,10 +393,27 @@ for (const file of unused) unlinkSync(join(OUT.work, file));
 if (unused.length) console.log(`removed ${unused.length} images from removed projects`);
 
 const indexPath = join(root, 'index.html');
-let html = readFileSync(indexPath, 'utf8');
+const before = readFileSync(indexPath, 'utf8');
+// Captured before the write, so a hand-edit to the parts of the page this
+// script does not generate — the hero, the story — still counts as a change.
+const editedOn = statSync(indexPath).mtime.toISOString().slice(0, 10);
+let html = before;
 html = inject(html, 'brands', brandsMarkup(logos));
 html = inject(html, 'filters', filtersMarkup());
 html = inject(html, 'cards', cards.join('') + '\n        ');
 html = inject(html, 'itemlist', itemListMarkup());
 writeFileSync(indexPath, html);
 console.log('index.html updated');
+
+// The sitemap's lastmod moves only when the page really changed, either because
+// this run rewrote the generated markup or because index.html was edited by hand
+// after the date the sitemap currently claims. Stamping it on every build would
+// tell crawlers the page is new each time the images are re-encoded.
+const sitemapPath = join(root, 'sitemap.xml');
+const sitemap = readFileSync(sitemapPath, 'utf8');
+const claimed = sitemap.match(/<lastmod>([^<]*)<\/lastmod>/)?.[1] ?? '';
+const today = new Date().toISOString().slice(0, 10);
+if ((html !== before || editedOn > claimed) && today !== claimed) {
+  writeFileSync(sitemapPath, sitemap.replace(/<lastmod>[^<]*<\/lastmod>/, `<lastmod>${today}</lastmod>`));
+  console.log(`sitemap lastmod ${claimed} -> ${today}`);
+}
