@@ -176,7 +176,7 @@
       "category": "hard-surface",
       "year": "2024",
       "alt": "A stylised avatar wearing a white football kit with a red chest band, Champions League sleeve badge and red socks",
-      "description": "A Champions League match kit built as Roblox UGC clothing: a football jersey, football shorts and socks. This outfit is also available for purchase in the VfB Stuttgart Roblox Experience.",
+      "description": "Translated the Champions League kit into wearable Roblox UGC, keeping the red chest band and sleeve badge readable at avatar scale. On sale in the club’s Roblox Experience.",
       "media": [
         {
           "video": "vfb-stuttgart-roblox-ugc",
@@ -190,13 +190,13 @@
       "category": "hard-surface",
       "year": "2023",
       "cover": "Hard_Surface_Modeling_ioi_award_Cover_2023.png",
-      "alt": "Five slate and green glass award trophies lined up, each engraved with a different year number",
-      "description": "A set of five long-service awards in slate and green glass, one for each milestone from one year to twenty, each with an engraved plate.",
+      "alt": "Five tall award columns lined up, each in a different grey or black stone with a jagged translucent green inlay and an engraved number from 01 to 20",
+      "description": "Designed a set of five long-service awards in different rare stone materials (quartzite, sandstone, andesite, basalt and granite) and green resin. One for each milestone from one year to twenty, each with an engraved plate.",
       "media": [
         {
           "image": "Hard_Surface_Modeling_ioi_award_Cover_2023.png",
           "label": "Line-up",
-          "alt": "Five slate and green glass award trophies lined up, each engraved with a different year number"
+          "alt": "Five tall award columns lined up, each in a different grey or black stone with a jagged translucent green inlay and an engraved number from 01 to 20"
         },
         {
           "video": "ioi-award-1",
@@ -226,7 +226,7 @@
       "category": "hard-surface",
       "year": "2023",
       "alt": "A gold commemorative medallion turning against black, a dragon crest on one face and a fighter on the other",
-      "description": "A gold promotional medallion for the Warner Bros. Mortal Kombat 1 video game release. The “Koin” shipped with the Mortal Kombat 1 Premium Edition.",
+      "description": "Modelled the gold “Koin” for the Warner Bros. Mortal Kombat 1 launch: dragon crest raised on one face, fighter engraved on the other. Shipped with the Premium Edition.",
       "media": [
         {
           "video": "mk1-medallion",
