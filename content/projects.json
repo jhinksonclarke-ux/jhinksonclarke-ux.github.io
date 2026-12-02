@@ -14,7 +14,7 @@
       "year": "2026",
       "cover": "Visualisation_Antibody_cover_2026.jpg",
       "alt": "A Y-shaped blue antibody latching onto two orange spike proteins rising from a pale viral surface, lit from above through blue fluid",
-      "description": "Illuminated Y-shaped antibody locks onto the spike proteins covering a virus.",
+      "description": "An illuminated Y-shaped antibody locks onto the spike proteins covering a virus.",
       "media": [
         {
           "image": "Visualisation_Antibody_Still_1280x720.jpg",
@@ -35,7 +35,7 @@
       "year": "2026",
       "cover": "environments_art_The_Last_Memory_2026.png",
       "alt": "Two figures sitting face to face in a dark, overgrown temple courtyard with a small glowing bloom in the doorway",
-      "description": "Inside a forgotten, vine choked sanctum, two dualities keep watch over a single remnant of what once was."
+      "description": "Inside a forgotten, vine-choked sanctum, two dualities keep watch over a single remnant of what once was."
     },
     {
       "slug": "wanderers",
@@ -48,7 +48,7 @@
     },
     {
       "slug": "aurevia",
-      "title": "Aurevia - Luxury Korean Skincare",
+      "title": "Aurevia – Luxury Korean Skincare",
       "category": "product",
       "year": "2026",
       "cover": "Product_Placement_Advert_Cover_Aurevia_2025.jpg",
@@ -92,7 +92,7 @@
       "year": "2025",
       "cover": "Product_Placement_Advert_Cover_Terra_SodaCan_2025.jpg",
       "alt": "A lime soda can in front of an illustrated tree, surrounded by lime slices, leaves and splashes",
-      "description": "Rich citrus greens and warm wood tones pop against a soft, sunlit gradient backdrop, ensuring strong shelf and poster visibility.",
+      "description": "Pushed citrus greens and warm wood tones against a soft, sunlit gradient so the can holds at poster scale.",
       "media": [
         {
           "image": "Product_Placement_Advert_Cover_Terra_SodaCan_2025.jpg",
@@ -117,12 +117,12 @@
     },
     {
       "slug": "zest-and-zing",
-      "title": "ZZ: Electric Blood Orange Soda",
+      "title": "ZZ – Electric Blood Orange Soda",
       "category": "product",
       "year": "2024",
       "cover": "Product_Placement_Advert_Cover_Z&Z_SodaCan_2024.png",
       "alt": "A blood orange soda can inside a swirling vortex of red lightning, under the words Bring On The Zest",
-      "description": "A bold, high energy digital ad for ZZ Electric Blood Orange Soda, designed to capture the flavour’s sharp citrus profile.",
+      "description": "Built a bold, high-energy ad around a vortex of red lightning to capture the flavour’s sharp citrus profile.",
       "media": [
         {
           "image": "Product_Placement_Advert_Cover_Z&Z_SodaCan_2024.png",
@@ -147,7 +147,7 @@
     },
     {
       "slug": "silk-lotus",
-      "title": "Silk Lotus - Luxury Skincare",
+      "title": "Silk Lotus – Luxury Skincare",
       "category": "product",
       "year": "2025",
       "cover": "Product_Placement_Advert_Cover_Silk_Lotus_Face Serum_2025.jpg",
@@ -227,7 +227,7 @@
       "category": "hard-surface",
       "year": "2023",
       "alt": "A gold commemorative medallion turning against black, a dragon crest on one face and a fighter on the other",
-      "description": "A gold promotional medallion for the Warner Bros. Mortal Kombat 1 video game release. Buyers will receive the “Koin” with the Mortal Kombat 1 Premium Edition.",
+      "description": "A gold promotional medallion for the Warner Bros. Mortal Kombat 1 video game release. The “Koin” shipped with the Mortal Kombat 1 Premium Edition.",
       "media": [
         {
           "video": "mk1-medallion",
@@ -242,7 +242,7 @@
       "year": "2022",
       "cover": "environments_art_ Fractured_World_2022.png",
       "alt": "A giant figure traced in electric-blue light rising from a rocky surface in space, holding a small planet",
-      "description": "Emerging from the dark, cradling a fragile, illuminated planet in the palm of its hand."
+      "description": "A titan emerges from the dark, cradling a fragile, illuminated planet in its palm."
     },
     {
       "slug": "temple-of-mind",
