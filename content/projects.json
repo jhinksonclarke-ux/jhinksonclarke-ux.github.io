@@ -35,7 +35,7 @@
       "year": "2026",
       "cover": "environments_art_The_Last_Memory_2026.png",
       "alt": "Two figures sitting face to face in a dark, overgrown temple courtyard with a small glowing bloom in the doorway",
-      "description": "Two figures sit facing each other in a dark, overgrown temple courtyard, lit only by a small bioluminescent bloom in the doorway."
+      "description": "Inside a forgotten, vine choked sanctum, two dualities keep watch over a single remnant of what once was."
     },
     {
       "slug": "wanderers",
@@ -44,7 +44,7 @@
       "year": "2026",
       "cover": "environments_art_Wanderers_2026.png",
       "alt": "Two pale figures walking over golden sand dunes under a low sun, casting long shadows",
-      "description": "Two pale figures cross golden dunes under a low sun, their shadows stretching long across the sand."
+      "description": "They paused on the crest to take in the silence."
     },
     {
       "slug": "aurevia",
@@ -83,7 +83,7 @@
       "year": "2025",
       "cover": "environments_art_ Ascension_2025.png",
       "alt": "A golden figure floating in a shaft of light above a dark, flooded cavern hung with stalactites",
-      "description": "A golden figure rises through a shaft of light in a flooded cavern, framed by hanging stalactites and teal-lit brickwork."
+      "description": "Out of the abyss and into the spotlight. A gilded figure defies gravity."
     },
     {
       "slug": "terra",
@@ -227,7 +227,7 @@
       "category": "hard-surface",
       "year": "2023",
       "alt": "A gold commemorative medallion turning against black, a dragon crest on one face and a fighter on the other",
-      "description": "A gold promotional medallion turning on a black stage: a dragon crest raised on one face, a fighter engraved on the other.",
+      "description": "A gold promotional medallion for the Warner Bros. Mortal Kombat 1 video game release. Buyers will receive the “Koin” with the Mortal Kombat 1 Premium Edition.",
       "media": [
         {
           "video": "mk1-medallion",
@@ -242,7 +242,7 @@
       "year": "2022",
       "cover": "environments_art_ Fractured_World_2022.png",
       "alt": "A giant figure traced in electric-blue light rising from a rocky surface in space, holding a small planet",
-      "description": "A giant figure traced in electric-blue light rises from a rocky surface into open space, holding a small planet in one hand."
+      "description": "Emerging from the dark, cradling a fragile, illuminated planet in the palm of its hand."
     },
     {
       "slug": "temple-of-mind",
@@ -251,7 +251,7 @@
       "year": "2022",
       "cover": "environments_art_Temple of Mind_2022 .png",
       "alt": "A seated figure on a circular platform above the clouds with a red arched bridge rising to a torii gate",
-      "description": "A lone figure rests on a circular platform above the clouds, where a red arched bridge climbs to a torii gate."
+      "description": "High above the clouds, a luminous seeker pauses at the edge of balance, gazing across."
     },
     {
       "slug": "limbo",
@@ -260,7 +260,7 @@
       "year": "2021",
       "cover": "environments_art_Limbo_2021.png",
       "alt": "A figure draped in a white sheet standing on still water while bodies hang limp in the misty air",
-      "description": "A draped, faceless figure stands on mirror-still water while bodies hang motionless in the misty air around it."
+      "description": "Caught between earth and sky, a shrouded watcher stands on the glassy plane between realities."
     },
     {
       "slug": "fruits-and-juice",
