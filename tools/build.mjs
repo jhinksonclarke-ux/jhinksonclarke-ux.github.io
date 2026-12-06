@@ -282,6 +282,12 @@ const VIEW_SIZES = '(min-width: 64em) calc(100vw - 28rem), 100vw';
 
 function cardMarkup(project, media, index) {
   const { slug, title, category, year } = project;
+  // A project can carry no caption. The paragraph is then left out of the card
+  // altogether, rather than emitted empty, so the caption bar and the viewer
+  // have nothing to read and no blank line to lay out.
+  const desc = project.description
+    ? `\n              <p class="card__desc">${esc(project.description)}</p>`
+    : '';
   const set = (ext) => CARD_WIDTHS.map((w) => `assets/img/work/${slug}-card-${w}.${ext} ${w}w`).join(', ');
   const film = media.find((m) => m.type === 'video');
   const preview = film ? ` data-preview="assets/video/${film.slug}-preview.mp4"` : '';
@@ -306,8 +312,7 @@ function cardMarkup(project, media, index) {
             </span>
             <div class="card__info">
               <h3 class="card__title" id="${slug}-title">${esc(title)}</h3>
-              <p class="card__meta" id="${slug}-meta"><span class="card__cat">${esc(categories[category])}</span>, <span class="card__year">${esc(year)}</span></p>
-              <p class="card__desc">${esc(project.description)}</p>
+              <p class="card__meta" id="${slug}-meta"><span class="card__cat">${esc(categories[category])}</span>, <span class="card__year">${esc(year)}</span></p>${desc}
             </div>
             <template class="card__media">${viewer}</template>
           </li>`;
@@ -359,7 +364,8 @@ function itemListMarkup() {
         name: p.title,
         genre: categories[p.category],
         dateCreated: p.year.slice(0, 4),
-        description: p.description,
+        // Left out entirely for a project that carries no caption.
+        ...(p.description ? { description: p.description } : {}),
         image: `${SITE_URL}assets/img/work/${p.slug}-card-640.webp`,
         creator: { '@id': `${SITE_URL}#jordan` },
       },

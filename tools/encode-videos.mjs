@@ -63,6 +63,14 @@ const clips = [
     src: 'Hard_Surface_Modeling_VFB_Stuttgart_Champions_League_Roblox_UGC_Clothing_2024.mp4', slug: 'vfb-stuttgart-roblox-ugc', size: 1080, fps: 30, crf: 23,
     preview: { start: 0, duration: 3.3 }, poster: 0.3,
   },
+  {
+    src: 'environments_art_Vigil_animation_2026.mp4', slug: 'vigil-02', size: 1080, fps: 24, crf: 28,
+    // Rain and spray cost far more bits than the turntables do: at the usual crf 23 this
+    // one clip weighed 11 MB. The rain texture hides the loss, so 28 holds up on a dark
+    // gradient pushed hard in review and more than halves the file.
+    // The excerpt runs from the calm before the lightning through the surge that follows it.
+    preview: { start: 4.4, duration: 3.3, crossfade: 0.4 }, poster: 5.2,
+  },
   // The Antibody animation is out while it is re-rendered. To put it back,
   // restore this clip and the `{ "video": "antibody", "label": "Animation" }`
   // media entry in content/projects.json, then run this script and the build:

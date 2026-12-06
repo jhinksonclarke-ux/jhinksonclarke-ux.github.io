@@ -28,6 +28,30 @@
       ]
     },
     {
+      "slug": "vigil-02",
+      "title": "Vigil // 02",
+      "category": "environment",
+      "year": "2026",
+      "cover": "environments_art_Vigil_Cover_2026.png",
+      "alt": "A lone figure standing on a crest of dark water in heavy rain, a bright band of light along the horizon behind them",
+      "media": [
+        {
+          "video": "vigil-02",
+          "label": "Animation"
+        },
+        {
+          "image": "environments_art_Vigil_Cover_2026.png",
+          "label": "Still",
+          "alt": "A lone figure standing on a crest of dark water in heavy rain, a bright band of light along the horizon behind them"
+        },
+        {
+          "image": "environments_art_Vigil_black_and_white_2026.png",
+          "label": "Clay",
+          "alt": "An untextured grey clay render of the same scene, the figure and the ocean surface stripped back to bare geometry"
+        }
+      ]
+    },
+    {
       "slug": "the-last-memory",
       "title": "The Last Memory",
       "category": "environment",

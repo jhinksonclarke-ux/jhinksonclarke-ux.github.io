@@ -7,6 +7,15 @@ const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)');
 const finePointer = matchMedia('(hover: hover) and (pointer: fine)');
 const clamp = (v, min, max) => Math.min(max, Math.max(min, v));
 
+// A project can carry no caption, and its card then has no .card__desc at all.
+// The target is emptied and hidden, so it neither keeps the previous project's
+// words nor leaves a gap of its own.
+const showDesc = (target, card) => {
+  const source = card.querySelector('.card__desc');
+  target.textContent = source ? source.textContent : '';
+  target.hidden = !source;
+};
+
 initTheme();
 initMenu();
 initSectionSpy();
@@ -291,7 +300,7 @@ function initWork() {
 
     capMeta.textContent = card.querySelector('.card__meta').textContent;
     capTitle.textContent = card.querySelector('.card__title').textContent;
-    capDesc.textContent = card.querySelector('.card__desc').textContent;
+    showDesc(capDesc, card);
     capOpen.href = link(card).getAttribute('href');
     caption.dataset.cat = card.dataset.cat;
     counter.textContent = `${index + 1} / ${cards.length}`;
@@ -536,7 +545,7 @@ function initViewer(work) {
     }
     meta.textContent = card.querySelector('.card__meta').textContent;
     title.textContent = card.querySelector('.card__title').textContent;
-    desc.textContent = card.querySelector('.card__desc').textContent;
+    showDesc(desc, card);
     dialog.dataset.cat = card.dataset.cat;
     const list = work.list();
     const i = list.indexOf(card);
