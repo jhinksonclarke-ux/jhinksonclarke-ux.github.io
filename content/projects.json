@@ -7,27 +7,6 @@
   },
   "projects": [
     {
-      "slug": "antibody",
-      "title": "Antibody",
-      "category": "visualisation",
-      "year": "2026",
-      "cover": "Visualisation_Antibody_cover_2026.jpg",
-      "alt": "A Y-shaped blue antibody latching onto two orange spike proteins rising from a pale viral surface, lit from above through blue fluid",
-      "description": "An illuminated Y-shaped antibody locks onto the spike proteins covering a virus.",
-      "media": [
-        {
-          "image": "Visualisation_Antibody_Still_1280x720.jpg",
-          "label": "Still",
-          "alt": "A single antibody gripping two spike proteins on the viral surface, shafts of light coming down through the fluid above"
-        },
-        {
-          "image": "Visualisation_Antibody_Still_1280x720_Black_and_white_2026.png",
-          "label": "Clay",
-          "alt": "An untextured grey clay render of the same shot, the antibody and the spike proteins stripped back to bare geometry"
-        }
-      ]
-    },
-    {
       "slug": "vigil-02",
       "title": "Vigil // 02",
       "category": "environment",
@@ -52,13 +31,34 @@
       ]
     },
     {
+      "slug": "antibody",
+      "title": "Antibody",
+      "category": "visualisation",
+      "year": "2026",
+      "cover": "Visualisation_Antibody_cover_2026.jpg",
+      "alt": "A Y-shaped blue antibody latching onto two orange spike proteins rising from a pale viral surface, lit from above through blue fluid",
+      "description": "An illuminated Y-shaped antibody locks onto the spike proteins covering a virus.",
+      "media": [
+        {
+          "image": "Visualisation_Antibody_Still_1280x720.jpg",
+          "label": "Still",
+          "alt": "A single antibody gripping two spike proteins on the viral surface, shafts of light coming down through the fluid above"
+        },
+        {
+          "image": "Visualisation_Antibody_Still_1280x720_Black_and_white_2026.png",
+          "label": "Clay",
+          "alt": "An untextured grey clay render of the same shot, the antibody and the spike proteins stripped back to bare geometry"
+        }
+      ]
+    },
+    {
       "slug": "the-last-memory",
       "title": "The Last Memory",
       "category": "environment",
       "year": "2026",
       "cover": "environments_art_The_Last_Memory_2026.png",
       "alt": "Two figures sitting face to face in a dark, overgrown temple courtyard with a small glowing bloom in the doorway",
-      "description": "Inside a forgotten, vine-choked sanctum, two dualities keep watch over a single remnant of what once was."
+      "description": "Two dualities face each other across a shadowed stone courtyard, separated by a remnant of what once was. The lone burst of colour frames remembrance as a fragile ritual shared."
     },
     {
       "slug": "wanderers",
@@ -67,7 +67,7 @@
       "year": "2026",
       "cover": "environments_art_Wanderers_2026.png",
       "alt": "Two pale figures walking over golden sand dunes under a low sun, casting long shadows",
-      "description": "Together they pause on the crest to take in the silence."
+      "description": "Two figures pause side by side atop a warm desert dune beneath a pale sun. Long shadows and drifting particles capture a fleeting moment of stillness."
     },
     {
       "slug": "aurevia",
@@ -106,7 +106,7 @@
       "year": "2025",
       "cover": "environments_art_ Ascension_2025.png",
       "alt": "A golden figure floating in a shaft of light above a dark, flooded cavern hung with stalactites",
-      "description": "Out of the abyss and into the spotlight. A gilded figure defies gravity."
+      "description": "Forged within a cavern, a gilded figure rises weightlessly as their potential is unleashed. Rippling emerald reflections transform the dark rock chamber into a space of transcendence."
     },
     {
       "slug": "terra",
@@ -274,7 +274,7 @@
       "year": "2022",
       "cover": "environments_art_Temple of Mind_2022 .png",
       "alt": "A seated figure on a circular platform above the clouds with a red arched bridge rising to a torii gate",
-      "description": "High above the clouds, a luminous seeker waits."
+      "description": "High above the clouds, a figure sits gazing toward an arched red bridge and torii gates that lead into the clouds. The scene portrays mental clarity as a sanctuary suspended above the world."
     },
     {
       "slug": "limbo",
@@ -283,7 +283,7 @@
       "year": "2021",
       "cover": "environments_art_Limbo_2021.png",
       "alt": "A figure draped in a white sheet standing on still water while bodies hang limp in the misty air",
-      "description": "Caught between earth and sky, a shrouded watcher stands on the glassy plane between realities."
+      "description": "Standing at life’s mirror, suspended between earth and sky. The scene reflections evoke the psychological stillness of being caught between states."
     },
     {
       "slug": "fruits-and-juice",
