@@ -53,7 +53,7 @@ const clips = [
     preview: { start: 0, duration: 10 }, poster: 6.12,
   },
   {
-    src: 'ZeiZee_Video_Slogan.mp4', slug: 'zest-zing-animation', size: 1080, fps: 24, crf: 23,
+    src: 'ZeiZee_Video_Slogan_v002.mp4', slug: 'zest-zing-animation', size: 1080, fps: 24, crf: 23,
     preview: { start: 0, duration: 12 }, poster: 0,
   },
   {
