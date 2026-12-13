@@ -74,28 +74,34 @@
       "title": "Aurevia – Luxury Korean Skincare",
       "category": "product",
       "year": "2026",
-      "cover": "Product_Placement_Advert_Cover_Aurevia_2025.jpg",
-      "alt": "A pale blue face cream tube standing on marble beside folded silk, under Korean skincare copy",
-      "description": "Centred the 50 ml Aurevia tube on a veined white marble pedestal, backed by softly draped ivory silk to convey rich hydration and refinement.",
+      "cover": "Aurevia_Still_Cover_Image.png",
+      "alt": "A pale blue face cream tube standing on veined marble beside a drop of cream, with champagne silk and a trail of gold sparkles behind it, under Korean skincare copy",
+      "description": "Centred the 50 ml Aurevia tube on a veined white marble pedestal, backed by softly draped champagne silk to convey rich hydration and refinement.",
       "media": [
         {
-          "image": "Product_Placement_Advert_Cover_Aurevia_2025.jpg",
+          "image": "Aurevia_Still_Cover_Image.png",
           "label": "Key visual",
-          "alt": "A pale blue face cream tube standing on marble beside folded silk, under Korean skincare copy"
+          "alt": "A pale blue face cream tube standing on veined marble beside a drop of cream, with champagne silk and a trail of gold sparkles behind it, under Korean skincare copy"
         },
         {
-          "image": "Product_Placement_Advert_Aurevia_Face_Cream_Tube_2026.png",
+          "image": "Aurevia_Still_Image.png",
           "label": "Render",
-          "alt": "The finished face cream tube, pale blue and lilac, on a soft blue studio background"
+          "alt": "The same face cream tube, marble and champagne silk without any wording"
         },
         {
-          "image": "Product_Placement_Advert_Aurevia_Face_Cream_Tube_Black_and_White_2026.mp4.png",
+          "image": "Aurevia_Clay_Image.png",
           "label": "Clay",
-          "alt": "An untextured grey clay render of the same tube, showing its shape and seam"
+          "alt": "An untextured grey clay render of the tube, cream drop, marble block and folds of silk"
         },
         {
-          "video": "aurevia-turntable",
-          "label": "Turntable"
+          "image": "Aurevia_Wireframe_Image.png",
+          "label": "Wireframe",
+          "alt": "The same scene with its wireframe drawn over the tube, marble and silk"
+        },
+        {
+          "video": "aurevia-animation",
+          "label": "Animation",
+          "alt": "Champagne silk sweeps in behind the face cream tube while gold sparkles spiral around it"
         }
       ]
     },
@@ -113,58 +119,70 @@
       "title": "Terra Lime Flavour Soda",
       "category": "product",
       "year": "2025",
-      "cover": "Product_Placement_Advert_Cover_Terra_SodaCan_2025.jpg",
-      "alt": "A lime soda can in front of an illustrated tree, surrounded by lime slices, leaves and splashes",
-      "description": "Pushed citrus greens and warm wood tones against a soft, sunlit gradient so the can holds at poster scale.",
+      "cover": "Terra_Lime_No_Fluid_Cover.png",
+      "alt": "A tilted lime soda can floating among ice cubes and lime slices on a sage green background, under the words Lime After Lime, It hits the spot",
+      "description": "Floated the can among ice cubes and lime slices on a flat sage green field, keeping the citrus greens clean so it holds at poster scale.",
       "media": [
         {
-          "image": "Product_Placement_Advert_Cover_Terra_SodaCan_2025.jpg",
+          "image": "Terra_Lime_No_Fluid_Cover.png",
           "label": "Key visual",
-          "alt": "A lime soda can in front of an illustrated tree, surrounded by lime slices, leaves and splashes"
+          "alt": "A tilted lime soda can floating among ice cubes and lime slices on a sage green background, under the words Lime After Lime, It hits the spot"
         },
         {
-          "image": "Product_Placement_Advert_Terra_SodaCan_2025.png",
+          "image": "Terra_Lime_No_Fluid_Still.png",
           "label": "Render",
-          "alt": "The finished lime soda can, beaded with condensation, on a pale studio background"
+          "alt": "The same floating can, ice cubes and lime slices without any wording"
         },
         {
-          "image": "Product_Placement_Advert_Terra_SodaCan_Black_and_White_2025.png",
+          "image": "Terra_Lime_No_Fluid_Clay.png",
           "label": "Clay",
-          "alt": "An untextured grey clay render of the same can, showing its form and water droplets"
+          "alt": "An untextured grey clay render of the can, ice cubes and lime slices"
         },
         {
-          "video": "terra-turntable",
-          "label": "Turntable"
+          "image": "Terra_Lime_No_Fluid_Wireframe.png",
+          "label": "Wireframe",
+          "alt": "The same scene with its wireframe drawn over the can, ice and lime slices"
+        },
+        {
+          "video": "terra-animation",
+          "label": "Animation",
+          "alt": "A lime soda can floating on a sage green background while ice cubes and lime slices drift around it"
         }
       ]
     },
     {
       "slug": "zest-and-zing",
-      "title": "ZZ – Electric Blood Orange Soda",
+      "title": "ZeiZee – Electric Blood Orange Soda",
       "category": "product",
       "year": "2024",
-      "cover": "Product_Placement_Advert_Cover_Z&Z_SodaCan_2024.png",
-      "alt": "A blood orange soda can inside a swirling vortex of red lightning, under the words Bring On The Zest",
-      "description": "Built a bold, high-energy ad around a vortex of red lightning to capture the flavour’s sharp citrus profile.",
+      "cover": "ZeiZee_Still_Cover.png",
+      "alt": "A ZeiZee blood orange soda can on a round black stand with blood orange slices and ice, lit by an orange glow, above the words Zap. Zee. ZeiZee. Feel the Charge!",
+      "description": "Staged the can on a black turntable with blood orange slices and ice, lit by a warm amber glow that carries the flavour across the frame.",
       "media": [
         {
-          "image": "Product_Placement_Advert_Cover_Z&Z_SodaCan_2024.png",
+          "image": "ZeiZee_Still_Cover.png",
           "label": "Key visual",
-          "alt": "A blood orange soda can inside a swirling vortex of red lightning, under the words Bring On The Zest"
+          "alt": "A ZeiZee blood orange soda can on a round black stand with blood orange slices and ice, lit by an orange glow, above the words Zap. Zee. ZeiZee. Feel the Charge!"
         },
         {
-          "image": "Product_Placement_Advert_Z&Z_SodaCan_2024.png",
+          "image": "ZeiZee_Still.png",
           "label": "Render",
-          "alt": "A blood orange soda can beaded with condensation on a soft pink studio background"
+          "alt": "The same can, blood orange slices and ice on the black stand without any wording"
         },
         {
-          "image": "Product_Placement_Advert_Z&Z_SodaCan_Black_and_White_2024.png",
+          "image": "ZeiZee_Clay.png",
           "label": "Clay",
-          "alt": "An untextured grey clay render of the same can, showing its form and water droplets"
+          "alt": "An untextured grey clay render of the can, orange slices, ice and stand"
         },
         {
-          "video": "zest-zing-turntable",
-          "label": "Turntable"
+          "image": "ZeiZee_Wireframe.png",
+          "label": "Wireframe",
+          "alt": "The same scene with its wireframe drawn over the can, slices, ice and stand"
+        },
+        {
+          "video": "zest-zing-animation",
+          "label": "Animation",
+          "alt": "The stand turns a full circle, showing every side of the blood orange soda can, the slices and the ice"
         }
       ]
     },
@@ -173,24 +191,34 @@
       "title": "Silk Lotus – Luxury Skincare",
       "category": "product",
       "year": "2025",
-      "cover": "Product_Placement_Advert_Cover_Silk_Lotus_Face Serum_2025.jpg",
-      "alt": "A serum bottle standing on rippling golden liquid, ringed by a swirl of liquid silk, in a Chinese-language beauty advert",
+      "cover": "Silk_Lotus_Face_Serum_Cover.png",
+      "alt": "An amber serum dropper bottle standing in rippling rose-gold water, with peach silk and drawn lotus flowers behind it, in a Chinese-language beauty advert",
       "description": "Adapted the Silk Lotus brand identity for a Chinese-speaking audience, pairing it with the poetic slogan “As smooth as silk, as elegant as a lotus”.",
       "media": [
         {
-          "image": "Product_Placement_Advert_Cover_Silk_Lotus_Face Serum_2025.jpg",
+          "image": "Silk_Lotus_Face_Serum_Cover.png",
           "label": "Key visual",
-          "alt": "A serum bottle standing on rippling golden liquid, ringed by a swirl of liquid silk, in a Chinese-language beauty advert"
+          "alt": "An amber serum dropper bottle standing in rippling rose-gold water, with peach silk and drawn lotus flowers behind it, in a Chinese-language beauty advert"
         },
         {
-          "image": "Product_Placement_Advert_Silk_Lotus_Face Serum_2025.png",
+          "image": "Silk_Lotus_Face_Serum_Still.png",
           "label": "Render",
-          "alt": "A glass serum dropper bottle standing on still pink water, mirrored in the surface"
+          "alt": "The same serum bottle, water and peach silk without any wording"
         },
         {
-          "image": "Product_Placement_Advert_Silk_Lotus_Face Serum_Black_and_White_2025.png",
+          "image": "Silk_Lotus_Face_Serum_Clay.png",
           "label": "Clay",
-          "alt": "An untextured grey clay render of the serum bottle, rippling the water beneath it"
+          "alt": "An untextured clay render of the tilted serum bottle and the ribbon of silk behind it"
+        },
+        {
+          "image": "Silk_Lotus_Face_Serum_Wireframe.png",
+          "label": "Wireframe",
+          "alt": "The same scene with its wireframe drawn over the bottle, silk and water"
+        },
+        {
+          "video": "silk-lotus-animation",
+          "label": "Animation",
+          "alt": "A serum bottle resting in rippling water while silk moves behind it and drops fall"
         }
       ]
     },

@@ -48,16 +48,21 @@ const clips = [
     preview: { start: 0, duration: 3.3 }, poster: 1.5,
   },
   {
-    src: 'Product_Placement_Advert_Terra_SodaCan_Turntable_2025.mp4', slug: 'terra-turntable', size: 1080, fps: 30, crf: 23,
-    preview: { start: 0, duration: 3.3 }, poster: 1,
+    src: 'Terra_Lime_No_Fluid_Video_Slogan.mp4', slug: 'terra-animation', size: 1080, fps: 24, crf: 23,
+    // This advert and the three after it are seamless loops, so the card plays the whole piece.
+    preview: { start: 0, duration: 10 }, poster: 6.12,
   },
   {
-    src: 'Product_Placement_Advert_Z&Z_SodaCan_Turntable_2024.mp4', slug: 'zest-zing-turntable', size: 1080, fps: 30, crf: 23,
-    preview: { start: 0, duration: 3.3 }, poster: 1,
+    src: 'ZeiZee_Video_Slogan.mp4', slug: 'zest-zing-animation', size: 1080, fps: 24, crf: 23,
+    preview: { start: 0, duration: 12 }, poster: 0,
   },
   {
-    src: 'Product_Placement_Advert_Aurevia_Turntable_Face_Cream_Tube_2026.mp4', slug: 'aurevia-turntable', size: 1080, fps: 30, crf: 23,
-    preview: { start: 0, duration: 3.3 }, poster: 0.2,
+    src: 'Aurevia_Face_Cream_Advert_With_Slogan.mp4', slug: 'aurevia-animation', size: 1080, fps: 30, crf: 23,
+    preview: { start: 0, duration: 12 }, poster: 6.5,
+  },
+  {
+    src: 'Silk_Lotus_Face_Serum_Video_Slogan.mp4', slug: 'silk-lotus-animation', size: 1080, fps: 24, crf: 23,
+    preview: { start: 0, duration: 12 }, poster: 0,
   },
   {
     src: 'Hard_Surface_Modeling_VFB_Stuttgart_Champions_League_Roblox_UGC_Clothing_2024.mp4', slug: 'vfb-stuttgart-roblox-ugc', size: 1080, fps: 30, crf: 23,
