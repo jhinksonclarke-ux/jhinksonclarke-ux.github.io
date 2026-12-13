@@ -7,9 +7,8 @@
   <meta name="description" content="Jordan Hinkson-Clarke (Shader Jay) is a London-based 3D designer making environments, product visuals, scientific visualisation and game-ready assets in Blender.">
   <meta name="author" content="Jordan Hinkson-Clarke">
   <link rel="canonical" href="https://shaderjhc.co.uk/">
-  <meta name="color-scheme" content="light dark">
-  <meta name="theme-color" content="#E6EBF0" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#021A2B" media="(prefers-color-scheme: dark)">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#021A2B">
   <script>
     // Runs before first paint so a pinned theme never flashes the system one.
     (function () {
@@ -85,7 +84,9 @@
       line-gap-override: 0%;
     }
     :root {
-      color-scheme: light dark;
+      /* Navy is the site's own look, so it is the default whatever the system
+         prefers. The toggle still offers light, and a pinned choice sticks. */
+      color-scheme: dark;
 
       /* Shader Jay palette */
       --navy: #03273F;
@@ -127,23 +128,14 @@
     :root[data-theme="light"] { color-scheme: light; }
     :root[data-theme="dark"] { color-scheme: dark; }
 
-    /* Browsers without light-dark() follow the system theme and hide the toggle. */
+    /* Browsers without light-dark() take the navy default and hide the toggle. */
     @supports not (color: light-dark(#000, #fff)) {
       :root {
-        --bg: #E6EBF0; --bg-raised: #F4F6F8; --ink: #03263E; --ink-soft: #3A566C; --line: #B9C6D2; --focus: #03263E;
-        --face: #03263E; --side-near: #7D95AA; --side-far: #C9D4DE; --drop: rgb(3 38 62 / .16);
-        --grid-minor: rgb(3 38 62 / .07); --grid-major: rgb(3 38 62 / .15);
-        --axis-x: rgb(196 45 66 / .5); --axis-y: rgb(78 132 34 / .5);
-        --env: #06735D; --hard: #1F52AD; --product: #8A5100; --vis: #6A33B8;
-      }
-      @media (prefers-color-scheme: dark) {
-        :root {
-          --bg: #021A2B; --bg-raised: #062740; --ink: #E7EDF2; --ink-soft: #A7BACB; --line: #1C3F5B; --focus: #F2F6F9;
-          --face: #D9E1E8; --side-near: #6A86A0; --side-far: #071D2F; --drop: rgb(0 0 0 / .5);
-          --grid-minor: rgb(167 186 203 / .06); --grid-major: rgb(167 186 203 / .13);
-          --axis-x: rgb(233 71 92 / .55); --axis-y: rgb(127 194 65 / .55);
-          --env: #3DDBB4; --hard: #8FB8FF; --product: #FFB84D; --vis: #C6A4FF;
-        }
+        --bg: #021A2B; --bg-raised: #062740; --ink: #E7EDF2; --ink-soft: #A7BACB; --line: #1C3F5B; --focus: #F2F6F9;
+        --face: #D9E1E8; --side-near: #6A86A0; --side-far: #071D2F; --drop: rgb(0 0 0 / .5);
+        --grid-minor: rgb(167 186 203 / .06); --grid-major: rgb(167 186 203 / .13);
+        --axis-x: rgb(233 71 92 / .55); --axis-y: rgb(127 194 65 / .55);
+        --env: #3DDBB4; --hard: #8FB8FF; --product: #FFB84D; --vis: #C6A4FF;
       }
       .theme-toggle { display: none !important; }
     }

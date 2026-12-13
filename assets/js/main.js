@@ -26,42 +26,40 @@ initCopy();
 
 // ---------------------------------------------------------------- theme
 
-// Two states, as the guidance recommends: follow the system, or pin the opposite.
+// Two states: the navy default, or light pinned. The system preference no longer
+// decides, because navy is the site's own look rather than a dark-mode variant of
+// it — so clearing the pin returns to navy, not to whatever the system asks for.
 function initTheme() {
   const button = document.querySelector('.theme-toggle');
   const scheme = document.querySelector('meta[name="color-scheme"]');
-  const themeColors = [...document.querySelectorAll('meta[name="theme-color"]')];
-  const system = matchMedia('(prefers-color-scheme: dark)');
+  const themeColor = document.querySelector('meta[name="theme-color"]');
   const COLORS = { light: '#E6EBF0', dark: '#021A2B' };
-  const effective = () => root.dataset.theme || (system.matches ? 'dark' : 'light');
+  const effective = () => root.dataset.theme || 'dark';
 
   function render() {
     const theme = effective();
     root.dataset.themeState = theme;
     button.setAttribute('aria-label', theme === 'dark' ? 'Switch to light theme' : 'Switch to dark theme');
-    for (const meta of themeColors) {
-      const fallback = meta.media.includes('dark') ? 'dark' : 'light';
-      meta.content = COLORS[root.dataset.theme || fallback];
-    }
+    themeColor.content = COLORS[theme];
   }
 
   button.addEventListener('click', () => {
     const next = effective() === 'dark' ? 'light' : 'dark';
-    const followsSystem = next === (system.matches ? 'dark' : 'light');
+    // Navy is the default, so it is held as the absence of a pin rather than as
+    // a stored value. Only light needs writing down.
     try {
-      if (followsSystem) localStorage.removeItem('color-scheme');
+      if (next === 'dark') localStorage.removeItem('color-scheme');
       else localStorage.setItem('color-scheme', next);
     } catch {}
-    if (followsSystem) {
+    if (next === 'dark') {
       delete root.dataset.theme;
-      scheme.content = 'light dark';
+      scheme.content = 'dark light';
     } else {
       root.dataset.theme = next;
       scheme.content = next;
     }
     render();
   });
-  system.addEventListener('change', render);
   render();
 }
 
