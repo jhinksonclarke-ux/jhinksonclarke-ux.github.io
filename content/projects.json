@@ -106,6 +106,42 @@
       ]
     },
     {
+      "slug": "haute-blink",
+      "title": "Haute Blink – Couture Lash Mascara",
+      "category": "product",
+      "year": "2026",
+      "cover": "Haute_Blink_Cover.png",
+      "alt": "A black and brushed-gold mascara tube beside its open cap and wand, against a sweeping arc of glossy black mascara on warm brown podiums, above the words Couture poise. Unapologetic drama.",
+      "description": "Staged the tube and its wand against a sweeping arc of glossy black mascara, lit in brushed gold and deep brown to carry the couture poise and unapologetic drama of the line.",
+      "media": [
+        {
+          "image": "Haute_Blink_Cover.png",
+          "label": "Key visual",
+          "alt": "A black and brushed-gold mascara tube beside its open cap and wand, against a sweeping arc of glossy black mascara on warm brown podiums, above the words Couture poise. Unapologetic drama."
+        },
+        {
+          "image": "Haute_Blink_Still.png",
+          "label": "Render",
+          "alt": "The tube standing on black marble beside its gold cap and wand, with a gold-bordered carton and black drapery behind and a mascara swatch on the gold ledge"
+        },
+        {
+          "image": "Haute_Blink_Clay.png",
+          "label": "Clay",
+          "alt": "An untextured clay render of the tube, cap and wand, the carton and the draped backdrop"
+        },
+        {
+          "image": "Haute_Blink_Wireframe.png",
+          "label": "Wireframe",
+          "alt": "The same scene with its wireframe drawn over the tube, cap, carton and drapery"
+        },
+        {
+          "video": "haute-blink-animation",
+          "label": "Animation",
+          "alt": "The tube turning beside its wand as a ribbon of mascara sweeps past, before the film moves to the dressed set and an opened presentation box"
+        }
+      ]
+    },
+    {
       "slug": "ascension",
       "title": "Ascension",
       "category": "environment",

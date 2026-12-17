@@ -65,6 +65,14 @@ const clips = [
     preview: { start: 0, duration: 12 }, poster: 0,
   },
   {
+    src: 'Haute_Blink_Video_Animation.mp4', slug: 'haute-blink-animation', size: 1080, fps: 24, crf: 23,
+    // Unlike the four adverts above, this one is a four-shot film rather than a loop: it
+    // opens dark, cuts to the splash, then the dressed set, then the opened box. Its first
+    // and last frames share almost nothing, so the card takes a crossfaded excerpt from
+    // inside the splash shot (3.50s to 7.50s) rather than the whole piece.
+    preview: { start: 3.7, duration: 3.3, crossfade: 0.4 }, poster: 5,
+  },
+  {
     src: 'Hard_Surface_Modeling_VFB_Stuttgart_Champions_League_Roblox_UGC_Clothing_2024.mp4', slug: 'vfb-stuttgart-roblox-ugc', size: 1080, fps: 30, crf: 23,
     preview: { start: 0, duration: 3.3 }, poster: 0.3,
   },
