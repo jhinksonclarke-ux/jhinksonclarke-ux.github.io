@@ -1,0 +1,55 @@
+# Runs the site's own checks after every change to main.
+#
+# What it does: installs the tools, serves the site exactly as committed, drives
+# a real Chrome over it, and fails if anything is broken - a missing image, a
+# caption that no longer matches projects.json, an accessibility regression, a
+# JavaScript error, a dead link.
+#
+# What it cannot do: stop a bad change reaching the live site. GitHub Pages
+# publishes from main by itself, so this runs alongside that rather than in
+# front of it. It is a smoke alarm, not a lock on the door - it tells you
+# quickly that something is wrong, within a few minutes of the push.
+#
+# If it fails, GitHub emails whoever pushed. Open the run, read the lines
+# beginning "FAIL" or "!", and that is the problem stated plainly.
+
+name: Checks
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch: # adds a "Run workflow" button, for checking on demand
+
+# A newer push makes an older run pointless, so let it be cancelled.
+concurrency:
+  group: checks-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      # The suites drive a real Chrome. The runner ships one; this fails early
+      # and plainly if a future runner image ever stops doing so, rather than
+      # surfacing as a confusing launch error later.
+      - name: Check Chrome is available
+        run: |
+          if ! command -v google-chrome >/dev/null; then
+            echo "::error::No Chrome on this runner. tests/browser.mjs needs one, or CHROME_PATH set."
+            exit 1
+          fi
+          google-chrome --version
+
+      - run: npm ci
+
+      - name: Run the checks
+        run: npm test
