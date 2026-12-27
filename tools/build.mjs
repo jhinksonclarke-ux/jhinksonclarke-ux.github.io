@@ -294,7 +294,7 @@ function cardMarkup(project, media, index) {
 
   const viewer = media.map((m) => {
     if (m.type === 'video') {
-      return `<video class="viewer__video" data-label="${esc(m.label)}" controls loop muted playsinline preload="metadata" poster="${m.poster}" width="${m.width}" height="${m.height}"><source src="${m.src}" type="video/mp4"></video>`;
+      return `<video class="viewer__video" data-label="${esc(m.label)}" controls controlslist="nodownload" loop muted playsinline preload="metadata" poster="${m.poster}" width="${m.width}" height="${m.height}"><source src="${m.src}" type="video/mp4"></video>`;
     }
     const s = (ext) => m.widths.map((w) => `assets/img/work/${m.base}-${w}.${ext} ${w}w`).join(', ');
     return `<picture data-label="${esc(m.label)}"><source type="image/avif" srcset="${s('avif')}" sizes="${VIEW_SIZES}"><img src="assets/img/work/${m.base}-${m.widths.at(-1)}.webp" srcset="${s('webp')}" sizes="${VIEW_SIZES}" width="${m.width}" height="${m.height}" alt="${esc(m.alt)}" decoding="async"></picture>`;
