@@ -90,13 +90,13 @@ const clips = [
     // The excerpt runs from the calm before the lightning through the surge that follows it.
     preview: { start: 4.4, duration: 3.3, crossfade: 0.4 }, poster: 5.2,
   },
-  // The Antibody animation is out while it is re-rendered. To put it back,
-  // restore this clip and the `{ "video": "antibody", "label": "Animation" }`
-  // media entry in content/projects.json, then run this script and the build:
-  // {
-  //   src: 'Visualisation_Antibody_Animation_1280x720.mp4', slug: 'antibody', width: 1280, fps: 25, crf: 23,
-  //   preview: { start: 8.5, duration: 3.3, crossfade: 0.4 }, poster: 12,
-  // },
+  {
+    src: 'Antibody_Animation_1920x1080.mp4', slug: 'antibody', width: 1920, fps: 25, crf: 26,
+    // The one widescreen film, so it is published wider than the square ones. At 26 it
+    // matches the original side by side and weighs about 6 MB; the usual 23 goes past 8.
+    // The excerpt is the antibody's second arm locking onto its spike.
+    preview: { start: 8.5, duration: 3.3, crossfade: 0.4 }, poster: 12,
+  },
 ];
 
 const H264 = ['-c:v', 'libx264', '-preset', 'slow', '-profile:v', 'high', '-pix_fmt', 'yuv420p', '-movflags', '+faststart'];
