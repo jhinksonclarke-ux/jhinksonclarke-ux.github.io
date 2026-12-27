@@ -73,6 +73,12 @@ const clips = [
     preview: { start: 3.7, duration: 3.3, crossfade: 0.4 }, poster: 5,
   },
   {
+    src: 'Sozen_Garrison_Without_Slogan.mp4', slug: 'sozen-garrison-animation', size: 1080, fps: 24, crf: 23,
+    // Loops like the first four adverts: the bottle glides in at the start and out at the
+    // end, so the last frame runs straight into the first.
+    preview: { start: 0, duration: 10 }, poster: 8.8,
+  },
+  {
     src: 'Hard_Surface_Modeling_VFB_Stuttgart_Champions_League_Roblox_UGC_Clothing_2024.mp4', slug: 'vfb-stuttgart-roblox-ugc', size: 1080, fps: 30, crf: 23,
     preview: { start: 0, duration: 3.3 }, poster: 0.3,
   },

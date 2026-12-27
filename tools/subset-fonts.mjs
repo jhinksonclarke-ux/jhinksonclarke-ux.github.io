@@ -19,7 +19,7 @@ const source = readFileSync(join(root, '.work', 'fonts-src', 'saira-latin-var.wo
 
 let chars = '';
 for (let c = 0x20; c <= 0x7e; c++) chars += String.fromCharCode(c);
-chars += ' ‘’“”–—…©é×';
+chars += ' ‘’“”–—…©é×Øø';
 
 const outputs = [
   { file: 'saira-text.woff2', axes: { wght: { min: 400, max: 700 }, wdth: 100 } },

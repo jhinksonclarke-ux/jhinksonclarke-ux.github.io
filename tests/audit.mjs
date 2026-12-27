@@ -282,7 +282,9 @@ note(`metadata: title ${meta.title.length} chars, description ${meta.description
 
 const ldImages = (list?.itemListElement || []).map((i) => i.item.image);
 for (const url of ldImages) {
-  const res = await tryFetch(url, { method: 'HEAD' });
+  // These name production even in a test copy, where a new piece is not published yet, so
+  // ask the copy under test for its own file.
+  const res = await tryFetch(url.replace(PRODUCTION, SITE.replace(/\/?$/, '/')), { method: 'HEAD' });
   if (!res?.ok) fail('seo', `structured data image missing: ${url}`);
 }
 note(`structured data images checked: ${ldImages.length}`);

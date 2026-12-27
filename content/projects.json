@@ -132,6 +132,41 @@
       ]
     },
     {
+      "slug": "sozen-garrison",
+      "title": "Søzen Garrison – Aftershave",
+      "category": "product",
+      "year": "2026",
+      "cover": "Sozen_Garrison_Still_Cover_Image_Without_Slogan.png",
+      "alt": "A faceted glass bottle of amber aftershave with a cream Søzen Garrison label and a knurled brass cap, standing on dark cracked rock as pale smoke curls behind it, under the words Søzen Garrison",
+      "media": [
+        {
+          "image": "Sozen_Garrison_Still_Cover_Image_Without_Slogan.png",
+          "label": "Key visual",
+          "alt": "A faceted glass bottle of amber aftershave with a cream Søzen Garrison label and a knurled brass cap, standing on dark cracked rock as pale smoke curls behind it, under the words Søzen Garrison"
+        },
+        {
+          "image": "Sozen_Garrison_Still_Image.png",
+          "label": "Render",
+          "alt": "The same bottle, rock and smoke without the words above"
+        },
+        {
+          "image": "Sozen_Garrison_Clay_Image.png",
+          "label": "Clay",
+          "alt": "An untextured clay render of the bottle and rock against the same dark backdrop, without the smoke"
+        },
+        {
+          "image": "Sozen_Garrison_Wireframe_Image.png",
+          "label": "Wireframe",
+          "alt": "A closer view of the bottle on its rock, drawn as a dark wireframe on grey"
+        },
+        {
+          "video": "sozen-garrison-animation",
+          "label": "Animation",
+          "alt": "The bottle glides onto the rock as smoke drifts behind it, its brass cap lifts away and settles back, then the camera closes in on the cap and label before the name Søzen Garrison appears"
+        }
+      ]
+    },
+    {
       "slug": "ascension",
       "title": "Ascension",
       "category": "environment",
