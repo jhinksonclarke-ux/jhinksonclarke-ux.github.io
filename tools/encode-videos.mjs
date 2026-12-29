@@ -79,6 +79,12 @@ const clips = [
     preview: { start: 0, duration: 10 }, poster: 8.8,
   },
   {
+    src: 'GBA_SP_Animation_1920_Fish_Game.mp4', slug: 'game-boy-advance-sp-animation', size: 1080, fps: 30, crf: 23,
+    // An eleven-shot film that ends with the console playing, nothing like its dark opening,
+    // so the card takes a crossfaded excerpt from the last shot, after the game has started.
+    preview: { start: 20.1, duration: 3.3, crossfade: 0.4 }, poster: 21,
+  },
+  {
     src: 'Hard_Surface_Modeling_VFB_Stuttgart_Champions_League_Roblox_UGC_Clothing_2024.mp4', slug: 'vfb-stuttgart-roblox-ugc', size: 1080, fps: 30, crf: 23,
     preview: { start: 0, duration: 3.3 }, poster: 0.3,
   },

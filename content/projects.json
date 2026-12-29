@@ -57,6 +57,41 @@
       ]
     },
     {
+      "slug": "game-boy-advance-sp",
+      "title": "Game Boy Advance SP",
+      "category": "hard-surface",
+      "year": "2026",
+      "cover": "GBA_SP_Still_Cover_Signed.png",
+      "alt": "An emerald green Game Boy Advance SP floating open with a Super Mario level on its screen, a black Super Mario Advance 4 cartridge in front of it, under the Game Boy Advance SP logo",
+      "media": [
+        {
+          "image": "GBA_SP_Still_Cover_Signed.png",
+          "label": "Key visual",
+          "alt": "An emerald green Game Boy Advance SP floating open with a Super Mario level on its screen, a black Super Mario Advance 4 cartridge in front of it, under the Game Boy Advance SP logo"
+        },
+        {
+          "image": "GBA_SP_Still_Signed.png",
+          "label": "Render",
+          "alt": "The same console standing open on a dark green surface, seen from the front right with its power light glowing green"
+        },
+        {
+          "image": "GBA_SP_Clay_Signed.png",
+          "label": "Clay",
+          "alt": "An untextured grey clay render of the open console from the same angle"
+        },
+        {
+          "image": "GBA_SP_Wireframe_Signed.png",
+          "label": "Wireframe",
+          "alt": "The same view of the console in grey with its wireframe drawn over the surface"
+        },
+        {
+          "video": "game-boy-advance-sp-animation",
+          "label": "Animation",
+          "alt": "Light sweeps across the closed console, a cartridge slides into it, the lid opens and the power switch slides on, then the screen starts up and Super Mario Advance 4 begins to play"
+        }
+      ]
+    },
+    {
       "slug": "the-last-memory",
       "title": "The Last Memory",
       "category": "environment",
