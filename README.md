@@ -35,6 +35,7 @@ Set up once with `npm install`. Video encoding also needs FFmpeg.
 | --- | --- |
 | `npm run build` | Images (AVIF + WebP), logos, icons, and the generated parts of `index.html` |
 | `node tools/encode-videos.mjs` | Web-sized films, card loops and poster frames from `MEDIA/` |
+| `node tools/sign.mjs <picture>` | A copy of a picture in `MEDIA/` with the Shader Jay signature in the corner |
 | `node tools/subset-fonts.mjs` | Rebuilds the two small Saira font files |
 | `npm run serve` | Local preview at <http://localhost:5173> |
 

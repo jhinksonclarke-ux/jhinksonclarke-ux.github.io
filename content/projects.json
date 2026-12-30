@@ -85,6 +85,11 @@
           "alt": "The same view of the console in grey with its wireframe drawn over the surface"
         },
         {
+          "video": "game-boy-advance-sp-turntable",
+          "label": "Turntable",
+          "alt": "The open console makes one full turn while the game plays on its screen, showing the Nintendo badge on the lid and the ports along the back"
+        },
+        {
           "video": "game-boy-advance-sp-animation",
           "label": "Animation",
           "alt": "Light sweeps across the closed console, a cartridge slides into it, the lid opens and the power switch slides on, then the screen starts up and Super Mario Advance 4 begins to play"
